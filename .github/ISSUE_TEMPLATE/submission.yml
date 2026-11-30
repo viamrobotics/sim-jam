@@ -1,0 +1,58 @@
+name: Sim Jam submission
+description: Submit your team's entry. One issue per team.
+title: "Entry: <team name>"
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not paste API keys, API key IDs, or passwords anywhere in it.
+  - type: input
+    id: team
+    attributes:
+      label: Team name
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Repository URL
+      description: The public GitHub repository with your code and README.
+      placeholder: https://github.com/your-name/your-repo
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: Machine link
+      description: The link to your machine's page in the Viam app, in the event org.
+      placeholder: https://app.viam.com/machine/...
+    validations:
+      required: true
+  - type: dropdown
+    id: simulator
+    attributes:
+      label: Simulator
+      options:
+        - MuJoCo (laptop)
+        - Isaac Sim (cloud)
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What your entry does
+      description: Two or three sentences. What is the task, and what does a passing run look like?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: My machine runs a `simjam-test` service that answers `reset` and `run`.
+          required: true
+        - label: My machine will stay online until 5:50 PM.
+          required: true
+        - label: There are no API keys or passwords in this issue or in my repository.
+          required: true
