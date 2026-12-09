@@ -34,8 +34,24 @@ body:
     attributes:
       label: Simulator
       options:
-        - MuJoCo (laptop)
-        - Isaac Sim (cloud)
+        - MuJoCo
+        - Isaac Sim
+    validations:
+      required: true
+  - type: dropdown
+    id: where_sim
+    attributes:
+      label: Where is your simulator running?
+      options:
+        - Your Laptop
+        - Viam Simulated Cloud
+    validations:
+      required: true
+  - type: textarea
+    id: teammates
+    attributes:
+      label: Who worked on this?
+      description: Add the names and emails of your teammates. We will use this to send prizes.
     validations:
       required: true
   - type: textarea
@@ -55,4 +71,6 @@ body:
         - label: My machine will stay online until 5:50 PM.
           required: true
         - label: There are no API keys or passwords in this issue or in my repository.
+          required: true
+        - label: Your fragment has been uploaded into the readme of your repository.
           required: true
