@@ -29,6 +29,14 @@ body:
       placeholder: https://app.viam.com/machine/...
     validations:
       required: true
+  - type: input
+    id: fragment_id
+    attributes:
+      label: Fragment ID
+      description: The ID of your fragment in the Viam app, in the event org.
+      placeholder: 7fda042a-f962-...
+    validations:
+      required: true
   - type: dropdown
     id: simulator
     attributes:
@@ -72,5 +80,5 @@ body:
           required: true
         - label: There are no API keys or passwords in this issue or in my repository.
           required: true
-        - label: Your fragment has been uploaded into the readme of your repository.
+        - label: Your fragment has been marked as public.
           required: true
