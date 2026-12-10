@@ -21,10 +21,6 @@ Your machine runs a generic service named `simjam-test` with two commands:
 
 Both starters include a working `simjam-test` for the starter task. Change `run` to test your own task.
 
-## Test runs
-
-From 2:30 PM, each submission gets one test run, and the result is posted as a comment on your issue. Test runs do not count. If yours fails, fix it and comment on your issue to ask for another.
-
 ## Do not post secrets
 
 Issues in this repository are public. Never paste an API key, API key ID, or password into an issue or commit one to your repository. Judges reach your machine through the event org, so they do not need your keys.
