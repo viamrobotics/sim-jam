@@ -21,12 +21,31 @@ body:
       placeholder: https://github.com/your-name/your-repo
     validations:
       required: true
+  - type: checkboxes
+    id: repo_checks
+    attributes:
+      label: Does your github repo have:
+      options:
+        - label: A module that you have published to Viam
+          required: true
+        - label: Copy and pasted json config of your machine
+          required: true
+        - label: There are no API keys or passwords in this issue or in my repository.
+          required: true
   - type: input
     id: machine
     attributes:
       label: Machine link
-      description: The link to your machine's page in the Viam app, in the event org.
+      description: The link to your machine's page in the Viam app, in the hackathons org.
       placeholder: https://app.viam.com/machine/...
+    validations:
+      required: true
+  - type: input
+    id: machine_name
+    attributes:
+      label: Machine Name
+      description: The name of your machine in the Viam app, in the hackathons org.
+      placeholder: Fun name!
     validations:
       required: true
   - type: dropdown
@@ -34,8 +53,24 @@ body:
     attributes:
       label: Simulator
       options:
-        - MuJoCo (laptop)
-        - Isaac Sim (cloud)
+        - MuJoCo
+        - Isaac Sim
+    validations:
+      required: true
+  - type: dropdown
+    id: where_sim
+    attributes:
+      label: Where is your simulator running?
+      options:
+        - Your Laptop
+        - Viam Simulated Cloud
+    validations:
+      required: true
+  - type: textarea
+    id: teammates
+    attributes:
+      label: Who worked on this?
+      description: Add the names and emails of your teammates. We will use this to send prizes.
     validations:
       required: true
   - type: textarea
