@@ -24,7 +24,7 @@ body:
   - type: checkboxes
     id: repo_checks
     attributes:
-      label: Does your github repo have:
+      label: "Does your GitHub repo have:"
       options:
         - label: A module that you have published to Viam
           required: true
